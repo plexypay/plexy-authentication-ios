@@ -26,7 +26,7 @@ targets:
     sources: Source
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.adyen.$PROJECT_NAME
+        PRODUCT_BUNDLE_IDENTIFIER: com.plexy.$PROJECT_NAME
   Tests:
     type: bundle.ui-testing
     platform: iOS
@@ -46,7 +46,7 @@ mkdir -p Source
 
 echo "
 import Foundation
-import AdyenAuthentication
+import PlexyAuthentication
 @main
 class EmptyClass {static func main() {}}
 "  > Source/EmptyClass.swift
@@ -62,7 +62,7 @@ echo "platform :ios, '12.0'
 target '$PROJECT_NAME' do
 use_frameworks!
 
-pod 'AdyenAuthentication', :path => '../'
+pod 'PlexyAuthentication', :path => '../'
 end
 
 post_install do |installer|

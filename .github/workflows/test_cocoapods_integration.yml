@@ -33,7 +33,7 @@ jobs:
         
         gem install cocoapods -v 1.10.2
         pod repo update
-        pod lib lint AdyenAuthentication.podspec --allow-warnings --verbose
+        pod lib lint PlexyAuthentication.podspec --allow-warnings --verbose
 
     - name: Test Cocoapods Integration
       run: |

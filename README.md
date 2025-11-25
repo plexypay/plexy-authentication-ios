@@ -1,6 +1,6 @@
-# AdyenAuthentication iOS SDK
+# PlexyAuthentication iOS SDK
 
-The **AdyenAuthentication SDK** provides reusable, secure, and easy-to-integrate two-factor authentication for sensitive use cases such as banking, issuing, and PSD2 strong customer authentication.
+The **PlexyAuthentication SDK** provides reusable, secure, and easy-to-integrate two-factor authentication for sensitive use cases such as banking, issuing, and PSD2 strong customer authentication.
 
 
 ## ⚙️ Installation
@@ -11,7 +11,7 @@ The SDK can be integrated via [CocoaPods](http://cocoapods.org), [Carthage](http
 
 1. Add the following line to your `Podfile`:
    ```ruby
-   pod 'AdyenAuthentication'
+   pod 'PlexyAuthentication'
    ```
 
 ### Carthage
@@ -20,7 +20,7 @@ The SDK can be integrated via [CocoaPods](http://cocoapods.org), [Carthage](http
 
 1. Add the following to your `Cartfile`:
    ```text
-   github "adyen/adyen-authentication-ios"
+   github "plexy/plexy-authentication-ios"
    ```
 2. Link the generated framework with your target as described in [Carthage’s guide](https://github.com/Carthage/Carthage#adding-frameworks-to-an-application).
 
@@ -28,7 +28,7 @@ The SDK can be integrated via [CocoaPods](http://cocoapods.org), [Carthage](http
 
 1. Follow Apple’s guide on [Adding Package Dependencies to Your App](https://developer.apple.com/documentation/xcode/adding_package_dependencies_to_your_app).
 2. Use the repository URL:  
-   `https://github.com/Adyen/adyen-authentication-ios`
+   `https://github.com/Plexy/plexy-authentication-ios`
 
 **Requirements:**  
 - Swift 5.7+  
@@ -39,17 +39,17 @@ The SDK can be integrated via [CocoaPods](http://cocoapods.org), [Carthage](http
 ### XCFramework Installation
 
 #### Dynamic xcFramework
-1. Drag `XCFramework/Dynamic/AdyenAuthentication.xcframework` into the **Frameworks, Libraries, and Embedded Content** section of your app target.
+1. Drag `XCFramework/Dynamic/PlexyAuthentication.xcframework` into the **Frameworks, Libraries, and Embedded Content** section of your app target.
 2. Choose **“Copy items if needed.”**
 
 #### Static xcFramework
-1. Drag `XCFramework/Static/AdyenAuthentication.xcframework` into the **Frameworks, Libraries, and Embedded Content** section.
+1. Drag `XCFramework/Static/PlexyAuthentication.xcframework` into the **Frameworks, Libraries, and Embedded Content** section.
 2. Ensure the framework is **not embedded**.
 ---
 
 ## 🔑 Prerequisites
 
-Before using the AdyenAuthentication SDK, configure your Xcode project with the required Apple capabilities.
+Before using the PlexyAuthentication SDK, configure your Xcode project with the required Apple capabilities.
 
 | Authentication Method | Required Capability | Documentation |
 |-----------------------|---------------------|---------------|
@@ -106,7 +106,7 @@ Ensure the **App Attest** capability and **App Attest entitlement** are configur
 let configuration = AuthenticationService.PassKeyConfiguration(
     relyingPartyIdentifier: "your-domain.com",
     displayName: "Your App Name",
-    consecutiveApprovalCancellationsLimit: 3 // Optional: refer AdyenAuthenticationError.consecutiveCancellationOnApproval
+    consecutiveApprovalCancellationsLimit: 3 // Optional: refer PlexyAuthenticationError.consecutiveCancellationOnApproval
 )
 let authenticationService = AuthenticationService(passKeyConfiguration: configuration)
 ```
@@ -122,7 +122,7 @@ do {
     let deviceSupportPayload = try authenticationService.checkSupport()
     // Send this payload to your backend for validation.
 } catch {
-    print("Device not supported: \(error)") // `AdyenAuthenticationError` if not supported.  
+    print("Device not supported: \(error)") // `PlexyAuthenticationError` if not supported.  
 }
 ```
 
@@ -138,7 +138,7 @@ If successful, `checkSupport()` returns a Base64 URL-encoded payload describing 
 do {
     let isDeviceRegistered = try await authenticationService.isDeviceRegistered(withAuthenticationInput: backendInput) /*The opaque string sdk input*/
 } catch error {
-    // refer: `AdyenAuthenticationError` for the type of errors.
+    // refer: `PlexyAuthenticationError` for the type of errors.
 }
 ```
 
@@ -148,7 +148,7 @@ do {
 do {
     let sdkOutput = try await authenticationService.register(withRegistrationInput: backendInput) /*The opaque string sdk input*/
 } catch error {
-    // refer: `AdyenAuthenticationError` for the type of errors.
+    // refer: `PlexyAuthenticationError` for the type of errors.
 }
 ```
 
@@ -159,7 +159,7 @@ do {
 do {
     let sdkOutput = try await authenticationService.authenticate(withAuthenticationInput: backendInput) /*The opaque string sdk input*/
 } catch error {
-    // refer: `AdyenAuthenticationError` for the type of errors.
+    // refer: `PlexyAuthenticationError` for the type of errors.
 }
 ```
 
@@ -170,26 +170,26 @@ Common `AuthenticationService.Error` cases includes:
 - `.deviceOwnerAuthenticationFailure` // Indicates that device owner authentication failed.
 
 
-For more such errors refer to the [source documentation](https://adyen.github.io/adyen-authentication-ios/).
+For more such errors refer to the [source documentation](https://plexy.github.io/plexy-authentication-ios/).
 
 ---
 
 ## 🧩 Support
 
-If you encounter a bug or have a feature request, [open an issue](https://github.com/Adyen/adyen-authentication-ios/issues/new/choose).  
-For other questions, [contact Adyen Support](https://support.adyen.com/hc/en-us/requests/new?ticket_form_id=360000705420).
+If you encounter a bug or have a feature request, [open an issue](https://github.com/Plexy/plexy-authentication-ios/issues/new/choose).  
+For other questions, [contact Plexy Support](https://support.plexy.com/hc/en-us/requests/new?ticket_form_id=360000705420).
 
 ---
 
 ## 🔒 See Also
 
-- [Reporting security issues](https://www.adyen.help/hc/en-us/articles/115001187330-How-do-I-report-a-possible-security-issue-to-Adyen-)  
-- [Security best practices](https://docs.adyen.com/online-payments/classic-integrations/api-integration-ecommerce/3d-secure/native-3ds2/ios-sdk-integration/security-best-practices)  
-- [Data security at Adyen](https://docs.adyen.com/development-resources/adyen-data-security)
+- [Reporting security issues](https://www.plexy.help/hc/en-us/articles/115001187330-How-do-I-report-a-possible-security-issue-to-Plexy-)  
+- [Security best practices](https://docs.plexy.com/online-payments/classic-integrations/api-integration-ecommerce/3d-secure/native-3ds2/ios-sdk-integration/security-best-practices)  
+- [Data security at Plexy](https://docs.plexy.com/development-resources/plexy-data-security)
 
 ---
 
 ## 📜 License
 
 This SDK is available under the **Apache License, Version 2.0**.  
-See the [LICENSE](https://github.com/Adyen/adyen-authentication-ios/blob/master/LICENSE) file for details.
+See the [LICENSE](https://github.com/Plexy/plexy-authentication-ios/blob/master/LICENSE) file for details.

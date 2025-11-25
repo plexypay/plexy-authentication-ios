@@ -1,0 +1,27 @@
+{
+  "object" : {
+    "artifacts" : [
+      {
+        "kind" : "xcframework",
+        "packageRef" : {
+          "identity" : "plexy-authentication-ios",
+          "kind" : "root",
+          "location" : "/Users/user/Documents/GitHub/plexy-authentication-ios",
+          "name" : "plexy-authentication-ios"
+        },
+        "path" : "/Users/user/Documents/GitHub/plexy-authentication-ios/XCFramework/Dynamic/PlexyAuthentication.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "PlexyAuthentication"
+      }
+    ],
+    "dependencies" : [
+
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

@@ -31,13 +31,13 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(name: \"AdyenAuthentication\", path: \"../\"),
+        .package(name: \"PlexyAuthentication\", path: \"../\"),
     ],
     targets: [
         .target(
             name: \"TempProject\",
             dependencies: [
-                .product(name: \"AdyenAuthentication\", package: \"AdyenAuthentication\")
+                .product(name: \"PlexyAuthentication\", package: \"PlexyAuthentication\")
             ]
         )
     ]

@@ -1,0 +1,11 @@
+framework module PlexyAuthentication {
+  umbrella header "PlexyAuthentication.h"
+  export *
+
+  module * { export * }
+}
+
+module PlexyAuthentication.Swift {
+  header "PlexyAuthentication-Swift.h"
+  requires objc
+}

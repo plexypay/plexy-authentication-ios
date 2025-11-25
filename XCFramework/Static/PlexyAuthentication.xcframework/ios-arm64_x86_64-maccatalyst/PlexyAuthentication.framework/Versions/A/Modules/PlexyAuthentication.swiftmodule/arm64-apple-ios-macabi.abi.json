@@ -1,0 +1,2919 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "PlexyAuthentication",
+    "printedName": "PlexyAuthentication",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "LocalAuthentication",
+        "printedName": "LocalAuthentication",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "DeviceCheck",
+        "printedName": "DeviceCheck",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "Import",
+        "name": "DeviceCheck",
+        "printedName": "DeviceCheck",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "Preconcurrency",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AuthenticationService",
+        "printedName": "AuthenticationService",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(configuration:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AuthenticationService",
+                "printedName": "PlexyAuthentication.AuthenticationService",
+                "usr": "s:19PlexyAuthentication0B7ServiceC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceCheckConfiguration",
+                "printedName": "PlexyAuthentication.DeviceCheckConfiguration",
+                "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:19PlexyAuthentication0B7ServiceC13configurationAcA24DeviceCheckConfigurationV_tcfc",
+            "mangledName": "$s19PlexyAuthentication0B7ServiceC13configurationAcA24DeviceCheckConfigurationV_tcfc",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(passKeyConfiguration:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AuthenticationService",
+                "printedName": "PlexyAuthentication.AuthenticationService",
+                "usr": "s:19PlexyAuthentication0B7ServiceC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PassKeyConfiguration",
+                "printedName": "PlexyAuthentication.PassKeyConfiguration",
+                "usr": "s:19PlexyAuthentication20PassKeyConfigurationV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:19PlexyAuthentication0B7ServiceC20passKeyConfigurationAcA04PasseF0V_tcfc",
+            "mangledName": "$s19PlexyAuthentication0B7ServiceC20passKeyConfigurationAcA04PasseF0V_tcfc",
+            "moduleName": "PlexyAuthentication",
+            "intro_iOS": "16.0",
+            "declAttributes": [
+              "AccessControl",
+              "Available",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "isDeviceRegistered",
+            "printedName": "isDeviceRegistered(withAuthenticationInput:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B7ServiceC18isDeviceRegistered04withB5InputSbSS_tYaKF",
+            "mangledName": "$s19PlexyAuthentication0B7ServiceC18isDeviceRegistered04withB5InputSbSS_tYaKF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "registeredCredentials",
+            "printedName": "registeredCredentials(withAuthenticationInput:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B7ServiceC21registeredCredentials04withB5InputSaySSGSS_tYaKF",
+            "mangledName": "$s19PlexyAuthentication0B7ServiceC21registeredCredentials04withB5InputSaySSGSS_tYaKF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "authenticate",
+            "printedName": "authenticate(withAuthenticationInput:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B7ServiceC12authenticate04withB5InputS2S_tYaKF",
+            "mangledName": "$s19PlexyAuthentication0B7ServiceC12authenticate04withB5InputS2S_tYaKF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "register",
+            "printedName": "register(withRegistrationInput:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B7ServiceC8register21withRegistrationInputS2S_tYaKF",
+            "mangledName": "$s19PlexyAuthentication0B7ServiceC8register21withRegistrationInputS2S_tYaKF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "isDeviceSupported",
+            "printedName": "isDeviceSupported",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19PlexyAuthentication0B7ServiceC17isDeviceSupportedSbvp",
+            "mangledName": "$s19PlexyAuthentication0B7ServiceC17isDeviceSupportedSbvp",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19PlexyAuthentication0B7ServiceC17isDeviceSupportedSbvg",
+                "mangledName": "$s19PlexyAuthentication0B7ServiceC17isDeviceSupportedSbvg",
+                "moduleName": "PlexyAuthentication",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "checkSupport",
+            "printedName": "checkSupport()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B7ServiceC12checkSupportSSyKF",
+            "mangledName": "$s19PlexyAuthentication0B7ServiceC12checkSupportSSyKF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "reset",
+            "printedName": "reset()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B7ServiceC5resetyyYaKF",
+            "mangledName": "$s19PlexyAuthentication0B7ServiceC5resetyyYaKF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:19PlexyAuthentication0B7ServiceC",
+        "mangledName": "$s19PlexyAuthentication0B7ServiceC",
+        "moduleName": "PlexyAuthentication",
+        "intro_iOS": "14.0",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "AuthenticationServiceProtocol",
+            "printedName": "AuthenticationServiceProtocol",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DeviceSupportCheckerProtocol",
+            "printedName": "DeviceSupportCheckerProtocol",
+            "usr": "s:19PlexyAuthentication28DeviceSupportCheckerProtocolP",
+            "mangledName": "$s19PlexyAuthentication28DeviceSupportCheckerProtocolP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CommonCrypto",
+        "printedName": "CommonCrypto",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "DeviceCheck",
+        "printedName": "DeviceCheck",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "Import",
+        "name": "LocalAuthentication",
+        "printedName": "LocalAuthentication",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DeviceCheckConfiguration",
+        "printedName": "DeviceCheckConfiguration",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "localizedRegistrationReason",
+            "printedName": "localizedRegistrationReason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV27localizedRegistrationReasonSSvp",
+            "mangledName": "$s19PlexyAuthentication24DeviceCheckConfigurationV27localizedRegistrationReasonSSvp",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV27localizedRegistrationReasonSSvg",
+                "mangledName": "$s19PlexyAuthentication24DeviceCheckConfigurationV27localizedRegistrationReasonSSvg",
+                "moduleName": "PlexyAuthentication",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "localizedAuthenticationReason",
+            "printedName": "localizedAuthenticationReason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV09localizedB6ReasonSSvp",
+            "mangledName": "$s19PlexyAuthentication24DeviceCheckConfigurationV09localizedB6ReasonSSvp",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV09localizedB6ReasonSSvg",
+                "mangledName": "$s19PlexyAuthentication24DeviceCheckConfigurationV09localizedB6ReasonSSvg",
+                "moduleName": "PlexyAuthentication",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "appleTeamIdentifier",
+            "printedName": "appleTeamIdentifier",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV19appleTeamIdentifierSSvp",
+            "mangledName": "$s19PlexyAuthentication24DeviceCheckConfigurationV19appleTeamIdentifierSSvp",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV19appleTeamIdentifierSSvg",
+                "mangledName": "$s19PlexyAuthentication24DeviceCheckConfigurationV19appleTeamIdentifierSSvg",
+                "moduleName": "PlexyAuthentication",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(localizedRegistrationReason:localizedAuthenticationReason:appleTeamIdentifier:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceCheckConfiguration",
+                "printedName": "PlexyAuthentication.DeviceCheckConfiguration",
+                "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV27localizedRegistrationReason0fbH019appleTeamIdentifierACSS_S2Stcfc",
+            "mangledName": "$s19PlexyAuthentication24DeviceCheckConfigurationV27localizedRegistrationReason0fbH019appleTeamIdentifierACSS_S2Stcfc",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:19PlexyAuthentication24DeviceCheckConfigurationV",
+        "mangledName": "$s19PlexyAuthentication24DeviceCheckConfigurationV",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AuthenticationServiceProtocol",
+        "printedName": "AuthenticationServiceProtocol",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "isDeviceRegistered",
+            "printedName": "isDeviceRegistered(withAuthenticationInput:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.Bool, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.Bool, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP18isDeviceRegistered04withB5Input10completionySS_ys6ResultOySbs5Error_pGYbctF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP18isDeviceRegistered04withB5Input10completionySS_ys6ResultOySbs5Error_pGYbctF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "registeredCredentials",
+            "printedName": "registeredCredentials(withAuthenticationInput:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<[Swift.String], any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<[Swift.String], any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP21registeredCredentials04withB5Input10completionySS_ys6ResultOySaySSGs5Error_pGYbctF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP21registeredCredentials04withB5Input10completionySS_ys6ResultOySaySSGs5Error_pGYbctF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "authenticate",
+            "printedName": "authenticate(withAuthenticationInput:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.String, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.String, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP12authenticate04withB5Input10completionySS_ys6ResultOySSs5Error_pGYbctF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP12authenticate04withB5Input10completionySS_ys6ResultOySSs5Error_pGYbctF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "register",
+            "printedName": "register(withRegistrationInput:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.String, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.String, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP8register21withRegistrationInput10completionySS_ys6ResultOySSs5Error_pGYbctF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP8register21withRegistrationInput10completionySS_ys6ResultOySSs5Error_pGYbctF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isDeviceRegistered",
+            "printedName": "isDeviceRegistered(withAuthenticationInput:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP18isDeviceRegistered04withB5InputSbSS_tYaKF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP18isDeviceRegistered04withB5InputSbSS_tYaKF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "protocolReq": true,
+            "intro_iOS": "13.0.0",
+            "declAttributes": [
+              "Available",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "registeredCredentials",
+            "printedName": "registeredCredentials(withAuthenticationInput:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP21registeredCredentials04withB5InputSaySSGSS_tYaKF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP21registeredCredentials04withB5InputSaySSGSS_tYaKF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "protocolReq": true,
+            "intro_iOS": "13.0.0",
+            "declAttributes": [
+              "Available",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "authenticate",
+            "printedName": "authenticate(withAuthenticationInput:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP12authenticate04withB5InputS2S_tYaKF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP12authenticate04withB5InputS2S_tYaKF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "protocolReq": true,
+            "intro_iOS": "13.0.0",
+            "declAttributes": [
+              "Available",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "register",
+            "printedName": "register(withRegistrationInput:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP8register21withRegistrationInputS2S_tYaKF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP8register21withRegistrationInputS2S_tYaKF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "protocolReq": true,
+            "intro_iOS": "13.0.0",
+            "declAttributes": [
+              "Available",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "reset",
+            "printedName": "reset()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolP5resetyyYaKF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP5resetyyYaKF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "protocolReq": true,
+            "intro_iOS": "13.0.0",
+            "declAttributes": [
+              "Available",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isDeviceRegistered",
+            "printedName": "isDeviceRegistered(withAuthenticationInput:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.Bool, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.Bool, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolPAAE18isDeviceRegistered04withB5Input10completionySS_ys6ResultOySbs5Error_pGYbctF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolPAAE18isDeviceRegistered04withB5Input10completionySS_ys6ResultOySbs5Error_pGYbctF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "registeredCredentials",
+            "printedName": "registeredCredentials(withAuthenticationInput:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<[Swift.String], any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<[Swift.String], any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolPAAE21registeredCredentials04withB5Input10completionySS_ys6ResultOySaySSGs5Error_pGYbctF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolPAAE21registeredCredentials04withB5Input10completionySS_ys6ResultOySaySSGs5Error_pGYbctF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "register",
+            "printedName": "register(withRegistrationInput:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.String, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.String, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolPAAE8register21withRegistrationInput10completionySS_ys6ResultOySSs5Error_pGYbctF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolPAAE8register21withRegistrationInput10completionySS_ys6ResultOySSs5Error_pGYbctF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "authenticate",
+            "printedName": "authenticate(withAuthenticationInput:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.String, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.String, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication0B15ServiceProtocolPAAE12authenticate04withB5Input10completionySS_ys6ResultOySSs5Error_pGYbctF",
+            "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolPAAE12authenticate04withB5Input10completionySS_ys6ResultOySSs5Error_pGYbctF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.AuthenticationServiceProtocol>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:19PlexyAuthentication0B15ServiceProtocolP",
+        "mangledName": "$s19PlexyAuthentication0B15ServiceProtocolP",
+        "moduleName": "PlexyAuthentication",
+        "genericSig": "<τ_0_0 : AnyObject, τ_0_0 : PlexyAuthentication.DeviceSupportCheckerProtocol>",
+        "sugared_genericSig": "<Self : AnyObject, Self : PlexyAuthentication.DeviceSupportCheckerProtocol>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DeviceSupportCheckerProtocol",
+            "printedName": "DeviceSupportCheckerProtocol",
+            "usr": "s:19PlexyAuthentication28DeviceSupportCheckerProtocolP",
+            "mangledName": "$s19PlexyAuthentication28DeviceSupportCheckerProtocolP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AuthenticationServices",
+        "printedName": "AuthenticationServices",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "LocalAuthentication",
+        "printedName": "LocalAuthentication",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "Preconcurrency"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "LocalAuthentication",
+        "printedName": "LocalAuthentication",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Security",
+        "printedName": "Security",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PlexyAuthenticationError",
+        "printedName": "PlexyAuthenticationError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "unknown",
+            "printedName": "unknown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlexyAuthenticationError",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                    "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO7unknownyA2CmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO7unknownyA2CmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "userCancelled",
+            "printedName": "userCancelled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlexyAuthenticationError",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                    "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO13userCancelledyA2CmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO13userCancelledyA2CmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "consecutiveCancellationOnApproval",
+            "printedName": "consecutiveCancellationOnApproval",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> (Swift.Int) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Int) -> PlexyAuthentication.PlexyAuthenticationError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(count: Swift.Int)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int",
+                            "printedName": "Swift.Int",
+                            "usr": "s:Si"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO33consecutiveCancellationOnApprovalyACSi_tcACmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO33consecutiveCancellationOnApprovalyACSi_tcACmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "noStoredCredentialsExist",
+            "printedName": "noStoredCredentialsExist",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlexyAuthenticationError",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                    "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO24noStoredCredentialsExistyA2CmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO24noStoredCredentialsExistyA2CmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "noStoredCredentialsMatch",
+            "printedName": "noStoredCredentialsMatch",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> ((any Swift.Error)?) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "((any Swift.Error)?) -> PlexyAuthentication.PlexyAuthenticationError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "(any Swift.Error)?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Error",
+                            "printedName": "any Swift.Error",
+                            "usr": "s:s5ErrorP"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO24noStoredCredentialsMatchyACs0C0_pSgcACmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO24noStoredCredentialsMatchyACs0C0_pSgcACmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "credentialsStoreFailure",
+            "printedName": "credentialsStoreFailure",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> (any Swift.Error) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any Swift.Error) -> PlexyAuthentication.PlexyAuthenticationError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO23credentialsStoreFailureyACs0C0_pcACmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO23credentialsStoreFailureyACs0C0_pcACmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "currentDeviceIsNotSupported",
+            "printedName": "currentDeviceIsNotSupported",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlexyAuthenticationError",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                    "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO27currentDeviceIsNotSupportedyA2CmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO27currentDeviceIsNotSupportedyA2CmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "invalidBundleIdentifier",
+            "printedName": "invalidBundleIdentifier",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlexyAuthenticationError",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                    "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO23invalidBundleIdentifieryA2CmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO23invalidBundleIdentifieryA2CmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "invalidBase64String",
+            "printedName": "invalidBase64String",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlexyAuthenticationError",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                    "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO19invalidBase64StringyA2CmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO19invalidBase64StringyA2CmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "payloadDecodingFailure",
+            "printedName": "payloadDecodingFailure",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> (any Swift.Error) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any Swift.Error) -> PlexyAuthentication.PlexyAuthenticationError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO22payloadDecodingFailureyACs0C0_pcACmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO22payloadDecodingFailureyACs0C0_pcACmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "payloadEncodingFailure",
+            "printedName": "payloadEncodingFailure",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> (any Swift.Error) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any Swift.Error) -> PlexyAuthentication.PlexyAuthenticationError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO22payloadEncodingFailureyACs0C0_pcACmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO22payloadEncodingFailureyACs0C0_pcACmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "deviceOwnerAuthenticationFailure",
+            "printedName": "deviceOwnerAuthenticationFailure",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> ((any Swift.Error)?) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "((any Swift.Error)?) -> PlexyAuthentication.PlexyAuthenticationError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "(any Swift.Error)?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Error",
+                            "printedName": "any Swift.Error",
+                            "usr": "s:s5ErrorP"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO011deviceOwnerB7FailureyACs0C0_pSgcACmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO011deviceOwnerB7FailureyACs0C0_pSgcACmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "deviceOwnerBiometricsHasChanged",
+            "printedName": "deviceOwnerBiometricsHasChanged",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlexyAuthenticationError",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                    "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO31deviceOwnerBiometricsHasChangedyA2CmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO31deviceOwnerBiometricsHasChangedyA2CmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "deviceIntegrityServiceFailure",
+            "printedName": "deviceIntegrityServiceFailure",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlexyAuthentication.PlexyAuthenticationError.Type) -> (any Swift.Error) -> PlexyAuthentication.PlexyAuthenticationError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any Swift.Error) -> PlexyAuthentication.PlexyAuthenticationError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlexyAuthentication.PlexyAuthenticationError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlexyAuthenticationError",
+                        "printedName": "PlexyAuthentication.PlexyAuthenticationError",
+                        "usr": "s:19PlexyAuthentication0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO29deviceIntegrityServiceFailureyACs0C0_pcACmF",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO29deviceIntegrityServiceFailureyACs0C0_pcACmF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "errorDescription",
+            "printedName": "errorDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19PlexyAuthentication0aB5ErrorO16errorDescriptionSSSgvp",
+            "mangledName": "$s19PlexyAuthentication0aB5ErrorO16errorDescriptionSSSgvp",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19PlexyAuthentication0aB5ErrorO16errorDescriptionSSSgvg",
+                "mangledName": "$s19PlexyAuthentication0aB5ErrorO16errorDescriptionSSSgvg",
+                "moduleName": "PlexyAuthentication",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:19PlexyAuthentication0aB5ErrorO",
+        "mangledName": "$s19PlexyAuthentication0aB5ErrorO",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "LocalizedError",
+            "printedName": "LocalizedError",
+            "usr": "s:10Foundation14LocalizedErrorP",
+            "mangledName": "$s10Foundation14LocalizedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DeviceSupportCheckerProtocol",
+        "printedName": "DeviceSupportCheckerProtocol",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "isDeviceSupported",
+            "printedName": "isDeviceSupported",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19PlexyAuthentication28DeviceSupportCheckerProtocolP02isC9SupportedSbvp",
+            "mangledName": "$s19PlexyAuthentication28DeviceSupportCheckerProtocolP02isC9SupportedSbvp",
+            "moduleName": "PlexyAuthentication",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19PlexyAuthentication28DeviceSupportCheckerProtocolP02isC9SupportedSbvg",
+                "mangledName": "$s19PlexyAuthentication28DeviceSupportCheckerProtocolP02isC9SupportedSbvg",
+                "moduleName": "PlexyAuthentication",
+                "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.DeviceSupportCheckerProtocol>",
+                "sugared_genericSig": "<Self where Self : PlexyAuthentication.DeviceSupportCheckerProtocol>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "checkSupport",
+            "printedName": "checkSupport()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication28DeviceSupportCheckerProtocolP05checkD0SSyKF",
+            "mangledName": "$s19PlexyAuthentication28DeviceSupportCheckerProtocolP05checkD0SSyKF",
+            "moduleName": "PlexyAuthentication",
+            "genericSig": "<τ_0_0 where τ_0_0 : PlexyAuthentication.DeviceSupportCheckerProtocol>",
+            "sugared_genericSig": "<Self where Self : PlexyAuthentication.DeviceSupportCheckerProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:19PlexyAuthentication28DeviceSupportCheckerProtocolP",
+        "mangledName": "$s19PlexyAuthentication28DeviceSupportCheckerProtocolP",
+        "moduleName": "PlexyAuthentication",
+        "genericSig": "<τ_0_0 : Swift.Sendable>",
+        "sugared_genericSig": "<Self : Swift.Sendable>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AuthenticationServices",
+        "printedName": "AuthenticationServices",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PassKeyConfiguration",
+        "printedName": "PassKeyConfiguration",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(relyingPartyIdentifier:displayName:consecutiveApprovalCancellationsLimit:presentationContextWindow:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PassKeyConfiguration",
+                "printedName": "PlexyAuthentication.PassKeyConfiguration",
+                "usr": "s:19PlexyAuthentication20PassKeyConfigurationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIWindow",
+                "printedName": "UIKit.UIWindow",
+                "hasDefaultArg": true,
+                "usr": "c:objc(cs)UIWindow"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:19PlexyAuthentication20PassKeyConfigurationV22relyingPartyIdentifier11displayName37consecutiveApprovalCancellationsLimit25presentationContextWindowACSS_SSSiSgSo8UIWindowCtcfc",
+            "mangledName": "$s19PlexyAuthentication20PassKeyConfigurationV22relyingPartyIdentifier11displayName37consecutiveApprovalCancellationsLimit25presentationContextWindowACSS_SSSiSgSo8UIWindowCtcfc",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:19PlexyAuthentication20PassKeyConfigurationV",
+        "mangledName": "$s19PlexyAuthentication20PassKeyConfigurationV",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "DeviceCheck",
+        "printedName": "DeviceCheck",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DeviceSupportChecker",
+        "printedName": "DeviceSupportChecker",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceSupportChecker",
+                "printedName": "PlexyAuthentication.DeviceSupportChecker",
+                "usr": "s:19PlexyAuthentication20DeviceSupportCheckerV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:19PlexyAuthentication20DeviceSupportCheckerVACycfc",
+            "mangledName": "$s19PlexyAuthentication20DeviceSupportCheckerVACycfc",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "isDeviceSupported",
+            "printedName": "isDeviceSupported",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19PlexyAuthentication20DeviceSupportCheckerV02isC9SupportedSbvp",
+            "mangledName": "$s19PlexyAuthentication20DeviceSupportCheckerV02isC9SupportedSbvp",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19PlexyAuthentication20DeviceSupportCheckerV02isC9SupportedSbvg",
+                "mangledName": "$s19PlexyAuthentication20DeviceSupportCheckerV02isC9SupportedSbvg",
+                "moduleName": "PlexyAuthentication",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "checkSupport",
+            "printedName": "checkSupport()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19PlexyAuthentication20DeviceSupportCheckerV05checkD0SSyKF",
+            "mangledName": "$s19PlexyAuthentication20DeviceSupportCheckerV05checkD0SSyKF",
+            "moduleName": "PlexyAuthentication",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:19PlexyAuthentication20DeviceSupportCheckerV",
+        "mangledName": "$s19PlexyAuthentication20DeviceSupportCheckerV",
+        "moduleName": "PlexyAuthentication",
+        "intro_iOS": "14.0",
+        "declAttributes": [
+          "AccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DeviceSupportCheckerProtocol",
+            "printedName": "DeviceSupportCheckerProtocol",
+            "usr": "s:19PlexyAuthentication28DeviceSupportCheckerProtocolP",
+            "mangledName": "$s19PlexyAuthentication28DeviceSupportCheckerProtocolP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "DeviceCheck",
+        "printedName": "DeviceCheck",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlexyAuthentication"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceInput.swift",
+      "kind": "StringLiteral",
+      "offset": 1417,
+      "length": 11,
+      "value": "\"challenge\""
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceInput.swift",
+      "kind": "StringLiteral",
+      "offset": 1475,
+      "length": 23,
+      "value": "\"registeredCredentials\""
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceInput.swift",
+      "kind": "StringLiteral",
+      "offset": 2343,
+      "length": 11,
+      "value": "\"challenge\""
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Utilities\/TaskSerialExecutor.swift",
+      "kind": "Array",
+      "offset": 209,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Utilities\/TaskSerialExecutor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 240,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceOutput.swift",
+      "kind": "IntegerLiteral",
+      "offset": 887,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceOutput.swift",
+      "kind": "StringLiteral",
+      "offset": 1799,
+      "length": 12,
+      "value": "\"clientData\""
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceOutput.swift",
+      "kind": "StringLiteral",
+      "offset": 1850,
+      "length": 6,
+      "value": "\"rpId\""
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceOutput.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3394,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceOutput.swift",
+      "kind": "StringLiteral",
+      "offset": 4964,
+      "length": 12,
+      "value": "\"clientData\""
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceOutput.swift",
+      "kind": "StringLiteral",
+      "offset": 5044,
+      "length": 14,
+      "value": "\"credentialId\""
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Input and Output\/AuthenticationServiceOutput.swift",
+      "kind": "StringLiteral",
+      "offset": 5097,
+      "length": 6,
+      "value": "\"rpId\""
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Core Service Implementations\/Passkey Service\/PassKeyAuthenticationService.swift",
+      "kind": "StringLiteral",
+      "offset": 3034,
+      "length": 50,
+      "value": "\"PlexyAuthentication.credentialIdentifier.passKey\""
+    },
+    {
+      "filePath": "@__swiftmacro_19PlexyAuthentication0039PassKeyAuthenticationServiceswift_jrGEmfMX67_8_9obfuscatefMf_.swift",
+      "kind": "StringLiteral",
+      "offset": 0,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "@__swiftmacro_19PlexyAuthentication0039PassKeyAuthenticationServiceswift_jrGEmfMX67_8_9obfuscatefMf_.swift",
+      "kind": "StringLiteral",
+      "offset": 5,
+      "length": 516,
+      "value": "\"\""
+    },
+    {
+      "filePath": "@__swiftmacro_19PlexyAuthentication0039PassKeyAuthenticationServiceswift_jrGEmfMX67_8_9obfuscatefMf_.swift",
+      "kind": "Array",
+      "offset": 26,
+      "length": 223,
+      "value": "[245, 37, 179, 163, 220, 84, 58, 162, 169, 254, 245, 157, 55, 154, 77, 4, 21, 57, 40, 184, 146, 106, 249, 159, 118, 72, 103, 205, 20, 218, 170, 204, 233, 70, 41, 202, 209, 217, 192, 59, 29, 153, 181, 41, 215, 228, 214, 176]"
+    },
+    {
+      "filePath": "@__swiftmacro_19PlexyAuthentication0039PassKeyAuthenticationServiceswift_jrGEmfMX67_8_9obfuscatefMf_.swift",
+      "kind": "Array",
+      "offset": 251,
+      "length": 224,
+      "value": "[180, 65, 202, 198, 178, 21, 79, 214, 193, 155, 155, 233, 94, 249, 44, 112, 124, 86, 70, 150, 241, 24, 156, 251, 19, 38, 19, 164, 117, 182, 227, 168, 140, 40, 93, 163, 183, 176, 165, 73, 51, 233, 212, 90, 164, 175, 179, 201]"
+    },
+    {
+      "filePath": "@__swiftmacro_19PlexyAuthentication0039PassKeyAuthenticationServiceswift_jrGEmfMX67_8_9obfuscatefMf_.swift",
+      "kind": "StringLiteral",
+      "offset": 520,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/Authentication Service\/Core Service Implementations\/Passkey Service\/PassKeyAuthenticationService.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4777,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/robertd\/Desktop\/Workspace\/Projects\/3ds2sdk\/Release3ds2\/plexy-3ds2-ios\/PlexyAuthentication\/AttestationService\/RetryDCAppAttestService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 455,
+      "length": 1,
+      "value": "3"
+    }
+  ]
+}

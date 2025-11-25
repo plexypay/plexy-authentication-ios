@@ -4,22 +4,22 @@
 import PackageDescription
 
 let package = Package(
-    name: "AdyenAuthentication",
+    name: "PlexyAuthentication",
     platforms: [
         .iOS(.v10),
         .macOS(.v10_15)
     ],
     products: [
         .library(
-            name: "AdyenAuthentication",
-            targets: ["AdyenAuthentication"]
+            name: "PlexyAuthentication",
+            targets: ["PlexyAuthentication"]
         )
     ],
     dependencies: [],
     targets: [
         .binaryTarget(
-            name: "AdyenAuthentication",
-            path: "XCFramework/Dynamic/AdyenAuthentication.xcframework"
+            name: "PlexyAuthentication",
+            path: "XCFramework/Dynamic/PlexyAuthentication.xcframework"
         )
     ]
 )

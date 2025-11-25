@@ -1,4 +1,4 @@
-name: Publish AdyenAuthentication.podspec
+name: Publish PlexyAuthentication.podspec
 on: [workflow_dispatch]
 jobs:
 
@@ -12,9 +12,9 @@ jobs:
       with:
         xcode-version: latest-stable
 
-    - name: Publish AdyenAuthentication.podspec
+    - name: Publish PlexyAuthentication.podspec
       run: |
         gem install cocoapods
-        pod trunk push AdyenAuthentication.podspec --allow-warnings
+        pod trunk push PlexyAuthentication.podspec --allow-warnings
       env:
         COCOAPODS_TRUNK_TOKEN: ${{ secrets.COCOAPODS_TRUNK_TOKEN }}
